@@ -8,7 +8,8 @@
 
 <br />
 
-[![Platforms](https://img.shields.io/badge/platforms-macOS%20%7C%20Linux%20%7C%20Windows-64748B)](docs/ci.workflow.example.yml)
+[![Platforms](https://img.shields.io/badge/platforms-macOS%20%7C%20Linux%20%7C%20Windows-64748B)](.github/workflows/ci.yml)
+[![CI](https://github.com/z3377097916-web/agentrewind/actions/workflows/ci.yml/badge.svg)](https://github.com/z3377097916-web/agentrewind/actions/workflows/ci.yml)
 [![Node.js >= 20](https://img.shields.io/badge/node-%3E%3D20.0.0-339933?logo=node.js&logoColor=white)](https://nodejs.org)
 [![Zero Dependencies](https://img.shields.io/badge/runtime%20dependencies-0-22D3EE)](package.json)
 [![No Git Required](https://img.shields.io/badge/git%20required-no-34D399)](docs/ARCHITECTURE.md)
