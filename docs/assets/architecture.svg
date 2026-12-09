@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 520" fill="none">
+  <defs>
+    <linearGradient id="archBg" x1="0" y1="0" x2="1120" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060B16"/>
+      <stop offset="100%" stop-color="#0E172A"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1120" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1120" height="520" rx="18" fill="url(#archBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1120" height="4" rx="2" fill="url(#accentBar)"/>
+
+  <text x="36" y="42" fill="#F8FAFC" font-family="ui-sans-serif,system-ui,sans-serif" font-size="20" font-weight="800">AgentRewind Architecture — Zero-Dependency Content-Addressable Time Machine</text>
+  <text x="36" y="64" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="12.5">Works on non-Git folders AND Git repos without touching .git history or clobbering uncommitted edits</text>
+
+  <!-- Column 1: Entry Surfaces -->
+  <g transform="translate(36, 92)">
+    <rect width="260" height="392" rx="14" fill="#0B1324" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.4"/>
+    <text x="18" y="30" fill="#22D3EE" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">1. AGENT &amp; HUMAN SURFACES</text>
+
+    <rect x="16" y="48" width="228" height="70" rx="10" fill="#101B33" stroke="#1E3A5F"/>
+    <text x="30" y="72" fill="#F8FAFC" font-family="ui-sans-serif,sans-serif" font-size="14" font-weight="700">MCP Server (stdio)</text>
+    <text x="30" y="92" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11">NDJSON &amp; Content-Length</text>
+    <text x="30" y="108" fill="#67E8F9" font-family="ui-monospace,monospace" font-size="10.5">6 rewind_* tools</text>
+
+    <rect x="16" y="132" width="228" height="70" rx="10" fill="#101B33" stroke="#4C1D95"/>
+    <text x="30" y="156" fill="#F8FAFC" font-family="ui-sans-serif,sans-serif" font-size="14" font-weight="700">Native DSH Cordis Plugin</text>
+    <text x="30" y="176" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11">npm &amp; Electron app.asar</text>
+    <text x="30" y="192" fill="#C4B5FD" font-family="ui-monospace,monospace" font-size="10.5">ctx.effect · 0 HTTP routes</text>
+
+    <rect x="16" y="216" width="228" height="70" rx="10" fill="#101B33" stroke="#065F46"/>
+    <text x="30" y="240" fill="#F8FAFC" font-family="ui-sans-serif,sans-serif" font-size="14" font-weight="700">Time-Travel Web UI</text>
+    <text x="30" y="260" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11">127.0.0.1 · 256-bit Bearer</text>
+    <text x="30" y="276" fill="#6EE7B7" font-family="ui-monospace,monospace" font-size="10.5">Origin Guard · Live SSE</text>
+
+    <rect x="16" y="300" width="228" height="74" rx="10" fill="#101B33" stroke="#334155"/>
+    <text x="30" y="324" fill="#F8FAFC" font-family="ui-sans-serif,sans-serif" font-size="14" font-weight="700">Cross-Platform CLI</text>
+    <text x="30" y="344" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11">checkpoint · list · status</text>
+    <text x="30" y="360" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="11">diff · restore · gc · demo</text>
+  </g>
+
+  <!-- Arrows Col 1 -> Col 2 -->
+  <g stroke="#22D3EE" stroke-width="2.2">
+    <line x1="296" y1="288" x2="342" y2="288"/>
+    <path d="M334 282 L343 288 L334 294" fill="none"/>
+  </g>
+
+  <!-- Column 2: Core Engine -->
+  <g transform="translate(346, 92)">
+    <rect width="380" height="392" rx="14" fill="#0B1324" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.4"/>
+    <text x="18" y="30" fill="#34D399" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">2. CORE ENGINE (ZERO RUNTIME DEPS)</text>
+
+    <rect x="16" y="48" width="348" height="72" rx="10" fill="#101B33" stroke="#1E3A5F"/>
+    <text x="30" y="72" fill="#F8FAFC" font-family="ui-sans-serif,sans-serif" font-size="14" font-weight="700">Ignore &amp; Path Security Firewall</text>
+    <text x="30" y="92" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11">Default ignores + .gitignore + symlink skip</text>
+    <text x="30" y="108" fill="#67E8F9" font-family="ui-monospace,monospace" font-size="10.5">Traversal &amp; root-escape rejection before I/O</text>
+
+    <rect x="16" y="132" width="348" height="72" rx="10" fill="#101B33" stroke="#9F1239"/>
+    <text x="30" y="156" fill="#F8FAFC" font-family="ui-sans-serif,sans-serif" font-size="14" font-weight="700">Delta Analyzer &amp; DELETION_SURGE Guard</text>
+    <text x="30" y="176" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11">+added / ~modified / -deleted / bytesDelta</text>
+    <text x="30" y="192" fill="#FDA4AF" font-family="ui-monospace,monospace" font-size="10.5">Flags sudden mass wipes in checkpoint &amp; status</text>
+
+    <rect x="16" y="216" width="348" height="72" rx="10" fill="#101B33" stroke="#1E40AF"/>
+    <text x="30" y="240" fill="#F8FAFC" font-family="ui-sans-serif,sans-serif" font-size="14" font-weight="700">Pure-JS Myers Unified Diff Engine</text>
+    <text x="30" y="260" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11">Snapshot↔Snapshot or Snapshot↔Live Disk</text>
+    <text x="30" y="276" fill="#93C5FD" font-family="ui-monospace,monospace" font-size="10.5">Binary-safe · ANSI color · zero git binary</text>
+
+    <rect x="16" y="300" width="348" height="74" rx="10" fill="#101B33" stroke="#065F46"/>
+    <text x="30" y="324" fill="#F8FAFC" font-family="ui-sans-serif,sans-serif" font-size="14" font-weight="700">Surgical Restore + Auto Safety Checkpoint</text>
+    <text x="30" y="344" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11">Pre-verifies blobs → auto pre-restore snap</text>
+    <text x="30" y="360" fill="#6EE7B7" font-family="ui-monospace,monospace" font-size="10.5">Full or --only restore · Atomic .tmp rename</text>
+  </g>
+
+  <!-- Arrows Col 2 -> Col 3 -->
+  <g stroke="#34D399" stroke-width="2.2">
+    <line x1="726" y1="210" x2="772" y2="210"/>
+    <path d="M764 204 L773 210 L764 216" fill="none"/>
+    <line x1="726" y1="360" x2="772" y2="360"/>
+    <path d="M764 354 L773 360 L764 366" fill="none"/>
+  </g>
+
+  <!-- Column 3: Storage Vault & Live Workspace -->
+  <g transform="translate(776, 92)">
+    <rect width="308" height="230" rx="14" fill="#0B1324" stroke="#A78BFA" stroke-opacity="0.5" stroke-width="1.4"/>
+    <text x="18" y="30" fill="#C4B5FD" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">3. CONTENT-ADDRESSABLE VAULT</text>
+    <text x="18" y="54" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11">~/.agentrewind/vaults/&lt;wsHash&gt;/</text>
+
+    <rect x="16" y="68" width="276" height="44" rx="8" fill="#101B33" stroke="#334155"/>
+    <text x="28" y="88" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="12" font-weight="700">index.json</text>
+    <text x="28" y="104" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="10.5">Atomic timeline &amp; delta index</text>
+
+    <rect x="16" y="120" width="276" height="44" rx="8" fill="#101B33" stroke="#334155"/>
+    <text x="28" y="140" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="12" font-weight="700">snapshots/&lt;id&gt;.json</text>
+    <text x="28" y="156" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="10.5">File tree SHA-256 + mode + alerts</text>
+
+    <rect x="16" y="172" width="276" height="44" rx="8" fill="#101B33" stroke="#4C1D95"/>
+    <text x="28" y="192" fill="#DDD6FE" font-family="ui-monospace,monospace" font-size="12" font-weight="700">blobs/&lt;ab&gt;/&lt;sha256&gt;.gz</text>
+    <text x="28" y="208" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="10.5">Gzip dedup · GC sweeps orphans</text>
+
+    <!-- Live Workspace Box -->
+    <rect y="248" width="308" height="144" rx="14" fill="#0B1324" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="1.4"/>
+    <text x="18" y="276" fill="#FBBF24" font-family="ui-monospace,monospace" font-size="12.5" font-weight="700">4. TARGET WORKSPACE (ANY DIR)</text>
+    <text x="18" y="302" fill="#E2E8F0" font-family="ui-monospace,monospace" font-size="11.5">• Non-Git prototype folders</text>
+    <text x="18" y="324" fill="#E2E8F0" font-family="ui-monospace,monospace" font-size="11.5">• Git repos (zero .git pollution)</text>
+    <text x="18" y="346" fill="#E2E8F0" font-family="ui-monospace,monospace" font-size="11.5">• Text &amp; binary assets intact</text>
+    <text x="18" y="368" fill="#6EE7B7" font-family="ui-monospace,monospace" font-size="11.5">• Human edits safe via --only</text>
+  </g>
+</svg>

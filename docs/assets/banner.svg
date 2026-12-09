@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="52%" stop-color="#0B162C"/>
+      <stop offset="100%" stop-color="#0E1E2E"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="84%" cy="74%" r="46%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="520" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="48%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="arcGrad" x1="730" y1="60" x2="1120" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="55%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="340" rx="22" fill="url(#bgGrad)"/>
+  <rect width="1200" height="340" rx="22" fill="url(#glowCyan)"/>
+  <rect width="1200" height="340" rx="22" fill="url(#glowEmerald)"/>
+  <rect x="1.5" y="1.5" width="1197" height="337" rx="20.5" stroke="#1E3352" stroke-width="1.5"/>
+
+  <!-- Subtle background grid -->
+  <g stroke="#1E293B" stroke-opacity="0.45" stroke-width="1">
+    <line x1="0" y1="85" x2="1200" y2="85"/>
+    <line x1="0" y1="170" x2="1200" y2="170"/>
+    <line x1="0" y1="255" x2="1200" y2="255"/>
+    <line x1="240" y1="0" x2="240" y2="340"/>
+    <line x1="480" y1="0" x2="480" y2="340"/>
+    <line x1="720" y1="0" x2="720" y2="340"/>
+    <line x1="960" y1="0" x2="960" y2="340"/>
+  </g>
+
+  <!-- Left brand copy -->
+  <g transform="translate(64, 58)">
+    <rect x="0" y="0" width="276" height="30" rx="15" fill="#0B1324" stroke="#22D3EE" stroke-opacity="0.5"/>
+    <circle cx="16" cy="15" r="4.5" fill="#34D399"/>
+    <text x="30" y="19.5" fill="#A5F3FC" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" font-weight="600">ZERO DEPENDENCIES · NO GIT REQUIRED</text>
+
+    <text x="0" y="98" fill="url(#titleGrad)" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="66" font-weight="900" letter-spacing="-2">AgentRewind</text>
+
+    <text x="2" y="138" fill="#E2E8F0" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="20.5" font-weight="600">Git-Independent Content-Addressable Time Machine for AI Agents.</text>
+    <text x="2" y="168" fill="#94A3B8" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15.5">SHA-256 Deduplicated Vault · Pure-JS Diff · Surgical Restore · Deletion-Surge Alerts</text>
+
+    <!-- Feature pills -->
+    <g transform="translate(0, 194)" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" font-weight="600">
+      <rect x="0" y="0" width="138" height="30" rx="8" fill="#0B1324" stroke="#243B5A"/>
+      <text x="14" y="19" fill="#22D3EE">SHA-256 Dedup</text>
+
+      <rect x="150" y="0" width="154" height="30" rx="8" fill="#0B1324" stroke="#243B5A"/>
+      <text x="164" y="19" fill="#34D399">Surgical --only</text>
+
+      <rect x="316" y="0" width="156" height="30" rx="8" fill="#0B1324" stroke="#243B5A"/>
+      <text x="330" y="19" fill="#FB7185">Deletion Guard</text>
+
+      <rect x="484" y="0" width="132" height="30" rx="8" fill="#0B1324" stroke="#243B5A"/>
+      <text x="498" y="19" fill="#A78BFA">MCP + DSH</text>
+    </g>
+  </g>
+
+  <!-- Right Time-Machine Timeline Visual -->
+  <g transform="translate(736, 36)">
+    <!-- Curved rewind arrow returning from Chaos back to Clean -->
+    <path d="M350 76 C330 22, 130 22, 92 70" stroke="url(#arcGrad)" stroke-width="3.5" stroke-dasharray="6 4" fill="none"/>
+    <path d="M98 54 L86 73 L107 73" stroke="#22D3EE" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <rect x="156" y="18" width="146" height="24" rx="12" fill="#0B162C" stroke="#22D3EE" stroke-opacity="0.6"/>
+    <text x="171" y="34" fill="#67E8F9" font-family="ui-monospace,monospace" font-size="11" font-weight="700">↺ SURGICAL REWIND</text>
+
+    <!-- Timeline backbone -->
+    <line x1="60" y1="126" x2="380" y2="126" stroke="#334155" stroke-width="3"/>
+
+    <!-- Node 1: Clean Snapshot -->
+    <rect x="14" y="84" width="136" height="84" rx="12" fill="#0B1324" stroke="#34D399" stroke-width="1.8"/>
+    <circle cx="34" cy="106" r="6" fill="#34D399"/>
+    <text x="48" y="110" fill="#F8FAFC" font-family="ui-sans-serif,sans-serif" font-size="13.5" font-weight="700">snap_01</text>
+    <text x="28" y="131" fill="#86EFAC" font-family="ui-monospace,monospace" font-size="11">clean-state</text>
+    <text x="28" y="150" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="10.5">7 files · sha256</text>
+
+    <!-- Node 2: Pre-Restore Safety -->
+    <rect x="166" y="180" width="142" height="78" rx="12" fill="#0B1324" stroke="#A78BFA" stroke-width="1.8"/>
+    <circle cx="186" cy="202" r="5.5" fill="#A78BFA"/>
+    <text x="200" y="206" fill="#F8FAFC" font-family="ui-sans-serif,sans-serif" font-size="13" font-weight="700">pre-restore</text>
+    <text x="180" y="226" fill="#DDD6FE" font-family="ui-monospace,monospace" font-size="10.5">auto safety snap</text>
+    <text x="180" y="244" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="10.5">100% reversible</text>
+    <line x1="236" y1="126" x2="236" y2="180" stroke="#A78BFA" stroke-width="2" stroke-dasharray="4 4"/>
+
+    <!-- Node 3: Rogue AI Chaos -->
+    <rect x="276" y="84" width="138" height="84" rx="12" fill="#170E19" stroke="#FB7185" stroke-width="1.8"/>
+    <circle cx="296" cy="106" r="6" fill="#FB7185"/>
+    <text x="310" y="110" fill="#FFF1F2" font-family="ui-sans-serif,sans-serif" font-size="13.5" font-weight="700">snap_02</text>
+    <text x="290" y="131" fill="#FDA4AF" font-family="ui-monospace,monospace" font-size="10.5">! DELETION_SURGE</text>
+    <text x="290" y="150" fill="#FCA5A5" font-family="ui-monospace,monospace" font-size="10.5">+1 ~2 -3 (-43%)</text>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+name: Feature Request
+description: Propose a new capability, alert rule, ignore behavior, or UI enhancement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Workflow Gap
+      description: What AI coding safety or recovery scenario are you trying to solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the CLI flag, MCP tool parameter, or UI behavior you envision.
+    validations:
+      required: true

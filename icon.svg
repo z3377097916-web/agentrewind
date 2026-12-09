@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070D1A"/>
+      <stop offset="100%" stop-color="#0F223A"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="20" y1="20" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="55%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="core" x1="46" y1="46" x2="82" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <rect x="3" y="3" width="122" height="122" rx="25" stroke="url(#ring)" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- Outer subtle dashed time orbit -->
+  <circle cx="64" cy="64" r="44" stroke="#22D3EE" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="4 6"/>
+  <!-- Rewind counter-clockwise arc -->
+  <path d="M96 64 A32 32 0 1 1 64 32 C76 32 86 38 92 47" stroke="url(#ring)" stroke-width="7.5" stroke-linecap="round"/>
+  <!-- Counter-clockwise rewind arrowhead -->
+  <path d="M55 21 L39 33 L56 42" stroke="#22D3EE" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Timeline snapshot checkpoints on arc -->
+  <circle cx="96" cy="64" r="6" fill="#070D1A" stroke="#34D399" stroke-width="3.5"/>
+  <circle cx="64" cy="96" r="6" fill="#070D1A" stroke="#A78BFA" stroke-width="3.5"/>
+  <circle cx="32" cy="64" r="6" fill="#070D1A" stroke="#22D3EE" stroke-width="3.5"/>
+  <!-- Central SHA-256 vault core -->
+  <polygon points="64,47 79,55.5 79,72.5 64,81 49,72.5 49,55.5" fill="url(#core)" fill-opacity="0.18" stroke="url(#core)" stroke-width="3"/>
+  <circle cx="64" cy="64" r="5.5" fill="#F8FAFC"/>
+</svg>

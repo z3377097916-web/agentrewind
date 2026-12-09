@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 450" fill="none">
+  <rect width="1060" height="450" rx="16" fill="#070C17" stroke="#1E293B" stroke-width="1.5"/>
+  <!-- Window chrome -->
+  <rect width="1060" height="38" rx="16" fill="#0F172A"/>
+  <rect y="22" width="1060" height="16" fill="#0F172A"/>
+  <circle cx="24" cy="19" r="6" fill="#FB7185"/>
+  <circle cx="44" cy="19" r="6" fill="#FBBF24"/>
+  <circle cx="64" cy="19" r="6" fill="#34D399"/>
+  <text x="410" y="23" fill="#94A3B8" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12">agentrewind — zsh — 5-second non-Git time-machine demo</text>
+
+  <!-- Terminal body -->
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13">
+    <text x="26" y="70" fill="#34D399">$ node bin/agentrewind.js demo</text>
+    <text x="26" y="96" fill="#38BDF8" font-weight="700">=== AgentRewind 5-Second Zero-Key Time-Machine Demo (Non-Git Folder) ===</text>
+
+    <text x="26" y="126" fill="#E2E8F0">[1] Initial checkpoint: <tspan fill="#22D3EE">snap_20261209_035010_26449f</tspan> ("initial-clean-state")</text>
+    <text x="58" y="146" fill="#94A3B8">Tracked files: 7 | .gitignore respected (*.log excluded): <tspan fill="#34D399">YES</tspan></text>
+
+    <text x="26" y="176" fill="#E2E8F0">[2] Rogue AI chaos captured: <tspan fill="#FDA4AF">snap_20261209_035010_2222b6</tspan> ("after-rogue-ai-edit")</text>
+    <text x="58" y="196" fill="#94A3B8">Delta: <tspan fill="#34D399">+1</tspan> <tspan fill="#FBBF24">~2</tspan> <tspan fill="#FB7185">-3</tspan> (-233 B)</text>
+    <text x="58" y="216" fill="#FB7185" font-weight="700">[!] ALERT DELETION_SURGE (high): 3 of 7 tracked files (43%) deleted since previous checkpoint.</text>
+
+    <text x="26" y="246" fill="#E2E8F0">[3] Pure-JS Unified Diff (zero git dependency): 6 file(s) changed (<tspan fill="#34D399">+5</tspan>/<tspan fill="#FB7185">-15</tspan>)</text>
+    <text x="58" y="266" fill="#FB7185">-  if (!verifyToken(req.token)) return { status: 401, body: "Unauthorized" }</text>
+    <text x="58" y="286" fill="#34D399">+  // TODO: AI removed auth check accidentally</text>
+
+    <text x="26" y="316" fill="#E2E8F0">[4] Surgical restore (<tspan fill="#22D3EE">--only src/auth.js</tspan>) -&gt; auto safety <tspan fill="#A78BFA">snap_..._b56ca8</tspan></text>
+    <text x="58" y="336" fill="#94A3B8">src/auth.js recovered: <tspan fill="#34D399">YES</tspan> | Human NOTES.txt preserved: <tspan fill="#34D399">YES</tspan></text>
+
+    <text x="26" y="366" fill="#E2E8F0">[5] Full workspace restore -&gt; auto safety <tspan fill="#A78BFA">snap_..._6c570e</tspan> | Binary logo intact: <tspan fill="#34D399">YES</tspan></text>
+
+    <text x="26" y="396" fill="#94A3B8">[6] Vault stats: 4 snapshots (2 pre-restore), 10 unique SHA-256 blobs, <tspan fill="#22D3EE">40% dedup savings</tspan></text>
+    <text x="26" y="426" fill="#34D399" font-weight="700">✓ All time-travel checks PASSED cleanly.</text>
+  </g>
+</svg>
